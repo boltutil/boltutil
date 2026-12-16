@@ -8,7 +8,7 @@
 
 BoltUtil は、Web サイト、SaaS、WooCommerce ストア向けの非カストディ型ステーブルコイン決済 API とホスト型決済ページです。加盟店のサーバーが注文を作成し、購入者が加盟店の受取アドレスへ送金します。BoltUtil はオンチェーン送金と承認条件を確認し、署名付き Webhook を送ります。秘密鍵やリカバリーフレーズは要求しません。
 
-[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[↓ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 <details>
 <summary>USDT · ウォレット決済 / 手動送金</summary>

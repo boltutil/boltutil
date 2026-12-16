@@ -8,7 +8,7 @@
 
 BoltUtil là API thanh toán stablecoin và trang thanh toán lưu trữ sẵn, không lưu ký, dành cho website, SaaS và cửa hàng WooCommerce. Máy chủ người bán tạo đơn; khách chuyển tiền đến ví người bán. BoltUtil kiểm tra giao dịch và xác nhận trên chuỗi rồi gửi Webhook có chữ ký. Dịch vụ không yêu cầu khóa riêng hay cụm từ khôi phục.
 
-[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[↓ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 <details>
 <summary>USDT · Thanh toán bằng ví / Chuyển thủ công</summary>

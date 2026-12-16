@@ -12,7 +12,7 @@ BoltUtil 官方 API 集成文档与商户侧代码示例。通过非托管支付
 
 商户后端创建订单，用户向商户配置的收款地址付款。BoltUtil 匹配链上转账并等待确认或最终性，再发送带签名的回调，由您的业务系统发货、充值或开通服务。BoltUtil 不要求私钥、助记词或提币权限。
 
-[查看服务端接入示例](examples/README.zh-CN.md) · [观看 26 秒英文演示（MP4）](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[查看服务端接入示例](examples/README.zh-CN.md) · [下载 26 秒英文演示（MP4）](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 本例应付 **10.001 USDT**。客户可用钱包支付或手动转账。检测到交易后，请等待确认，无需再次付款。演示商店实际下单会使用真实资金。
 

@@ -8,7 +8,7 @@
 
 BoltUtil; web siteleri, SaaS ürünleri ve WooCommerce mağazaları için saklama hizmeti sunmayan bir stablecoin ödeme API’si ve barındırılan ödeme sayfasıdır. Sunucunuz siparişi oluşturur, müşteri satıcının adresine ödeme yapar. BoltUtil zincir üzerindeki transferi ve onayları doğruladıktan sonra imzalı Webhook gönderir. Özel anahtar veya kurtarma ifadesi istemez.
 
-[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[↓ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 <details>
 <summary>USDT · Cüzdanla ödeme / Manuel transfer</summary>

@@ -8,7 +8,7 @@
 
 BoltUtil — API платежей в стейблкоинах и размещённая платёжная страница без хранения средств платформой. Подходит для сайтов, SaaS и магазинов WooCommerce. Сервер продавца создаёт заказ; клиент переводит средства на адрес продавца. После проверки перевода и подтверждений BoltUtil отправляет подписанный Webhook. Приватные ключи и seed-фразы не требуются.
 
-[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[↓ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 <details>
 <summary>USDT · Оплата кошельком / Ручной перевод</summary>

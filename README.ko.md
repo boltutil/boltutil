@@ -8,7 +8,7 @@
 
 BoltUtil은 웹사이트, SaaS, WooCommerce 스토어를 위한 비수탁 스테이블코인 결제 API와 호스팅 결제 페이지입니다. 판매자 서버가 주문을 만들고 고객은 판매자의 수취 주소로 송금합니다. BoltUtil은 온체인 전송과 확인 조건을 검증한 뒤 서명된 Webhook을 보냅니다. 개인 키나 복구 문구를 요구하지 않습니다.
 
-[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[↓ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 <details>
 <summary>USDT · 지갑 결제 / 수동 송금</summary>

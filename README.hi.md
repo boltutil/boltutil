@@ -8,7 +8,7 @@
 
 BoltUtil वेबसाइट, SaaS और WooCommerce स्टोर के लिए एक नॉन-कस्टोडियल स्टेबलकॉइन भुगतान API और होस्ट किया गया चेकआउट है। व्यापारी का सर्वर ऑर्डर बनाता है और ग्राहक व्यापारी के पते पर भुगतान करता है। BoltUtil ऑन-चेन ट्रांसफ़र और आवश्यक पुष्टियों की जाँच के बाद हस्ताक्षरित Webhook भेजता है। यह निजी कुंजी या रिकवरी फ़्रेज़ नहीं माँगता।
 
-[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[↓ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 <details>
 <summary>USDT · वॉलेट से भुगतान / मैन्युअल ट्रांसफ़र</summary>

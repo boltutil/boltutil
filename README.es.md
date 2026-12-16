@@ -8,7 +8,7 @@
 
 BoltUtil es una API de pagos con stablecoins y una página de pago alojada, sin custodia, para sitios web, SaaS y tiendas WooCommerce. Tu servidor crea el pedido; el cliente paga a la dirección del comerciante. BoltUtil verifica la transferencia y las confirmaciones antes de enviar un Webhook firmado. No solicita claves privadas ni frases de recuperación.
 
-[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[↓ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 <details>
 <summary>USDT · Pago con billetera / Transferencia manual</summary>

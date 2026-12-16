@@ -17,7 +17,7 @@ This repository contains public documentation and integration examples, not the 
 
 Create an order from your backend. Your customer pays the merchant’s receiving wallet. BoltUtil matches the on-chain transfer, waits for the required confirmation or finality, then sends a signed Webhook so your application can fulfill the order.
 
-[Explore server examples](examples/README.md) · [Watch the 26-second payment API demo (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+[Explore server examples](examples/README.md) · [Download the 26-second payment API demo (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
 The exact amount for this order is **10.001 USDT**. Pay by wallet or manual transfer. Once detected, wait for confirmation without sending again. Purchases in the separate demo shop use real funds.
 
