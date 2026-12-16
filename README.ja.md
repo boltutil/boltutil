@@ -4,6 +4,10 @@
 
 ## USDT・USDC 決済を、あなたのウォレットへ直接。
 
+[![デモストアを見る](.github/demo/ja.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ja_website)
+
+閲覧は無料です。決済には実際の資金が使われます。
+
 [無料で始める](https://boltutil.com/ja/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ja_start) · [API ドキュメント](https://boltutil.com/ja/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ja_docs) · [料金](https://boltutil.com/ja/pricing?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ja_pricing)
 
 BoltUtil は、Web サイト、SaaS、WooCommerce ストア向けの非カストディ型ステーブルコイン決済 API とホスト型決済ページです。加盟店のサーバーが注文を作成し、購入者が加盟店の受取アドレスへ送金します。BoltUtil はオンチェーン送金と承認条件を確認し、署名付き Webhook を送ります。秘密鍵やリカバリーフレーズは要求しません。
@@ -24,6 +28,8 @@ BoltUtil は、Web サイト、SaaS、WooCommerce ストア向けの非カスト
 | [![確認中](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![決済完了](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 </details>
+
+[**デモストアで USDT と USDC の決済画面を見る ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ja_website) · 閲覧は無料です。決済には実際の資金が使われます。
 
 ## 対応ネットワークと資産
 

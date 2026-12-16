@@ -8,13 +8,17 @@ BoltUtil 官方 API 集成文档与商户侧代码示例。通过非托管支付
 
 本仓库提供公开文档与集成示例，不包含闭源托管平台源码；WooCommerce 插件单独开源。
 
-[**免费开始**](https://boltutil.com/zh/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=zh-CN_start) · [**开发者文档**](https://boltutil.com/zh/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=zh-CN_docs) · [**体验收银台交互**](https://boltutil.com/zh?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=zh-CN_checkout-demo#wallet-checkout) · [**WooCommerce 演示店**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=zh-CN_website) · [**安装 WooCommerce 插件**](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
+[![体验演示商城](.github/demo/zh-CN.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=zh-CN_website)
+
+免费浏览，实际付款会使用真实资金。
+
+[**免费开始**](https://boltutil.com/zh/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=zh-CN_start) · [**开发者文档**](https://boltutil.com/zh/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=zh-CN_docs) · [**体验收银台交互**](https://boltutil.com/zh?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=zh-CN_checkout-demo#wallet-checkout) · [**安装 WooCommerce 插件**](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
 
 商户后端创建订单，用户向商户配置的收款地址付款。BoltUtil 匹配链上转账并等待确认或最终性，再发送带签名的回调，由您的业务系统发货、充值或开通服务。BoltUtil 不要求私钥、助记词或提币权限。
 
 [查看服务端接入示例](examples/README.zh-CN.md) · [下载 26 秒英文演示（MP4）](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
-本例应付 **10.001 USDT**。客户可用钱包支付或手动转账。检测到交易后，请等待确认，无需再次付款。演示商店实际下单会使用真实资金。
+本例应付 **10.001 USDT**。客户可用钱包支付或手动转账。检测到交易后，请等待确认，无需再次付款。
 
 **模拟订单，请勿付款。**
 
@@ -25,6 +29,8 @@ BoltUtil 官方 API 集成文档与商户侧代码示例。通过非托管支付
 | 确认中 | 支付完成 |
 |:---:|:---:|
 | [![确认中](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![支付完成](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
+
+[**进入演示商城，体验 USDT 和 USDC 结账 ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=zh-CN_website) · 免费浏览，实际付款会使用真实资金。
 
 ## 接入能力概览
 

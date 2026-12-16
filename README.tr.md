@@ -4,6 +4,10 @@
 
 ## USDT ve USDC ödemeleri doğrudan cüzdanınıza.
 
+[![Demo mağazası](.github/demo/tr.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=tr_website)
+
+Mağazayı gezmek ücretsizdir. Ödemelerde gerçek para kullanılır.
+
 [Ücretsiz başlayın](https://boltutil.com/tr/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=tr_start) · [API belgeleri](https://boltutil.com/tr/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=tr_docs) · [Fiyatlar](https://boltutil.com/tr/pricing?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=tr_pricing)
 
 BoltUtil; web siteleri, SaaS ürünleri ve WooCommerce mağazaları için saklama hizmeti sunmayan bir stablecoin ödeme API’si ve barındırılan ödeme sayfasıdır. Sunucunuz siparişi oluşturur, müşteri satıcının adresine ödeme yapar. BoltUtil zincir üzerindeki transferi ve onayları doğruladıktan sonra imzalı Webhook gönderir. Özel anahtar veya kurtarma ifadesi istemez.
@@ -24,6 +28,8 @@ BoltUtil; web siteleri, SaaS ürünleri ve WooCommerce mağazaları için saklam
 | [![Onaylanıyor](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![Ödeme onaylandı](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 </details>
+
+[**Demo mağazasında USDT ve USDC ile ödeme adımlarını inceleyin ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=tr_website) · Mağazayı gezmek ücretsizdir. Ödemelerde gerçek para kullanılır.
 
 ## Ağlar ve varlıklar
 

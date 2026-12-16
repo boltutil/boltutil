@@ -4,6 +4,10 @@
 
 ## Nhận USDT và USDC trực tiếp vào ví của bạn.
 
+[![Cửa hàng demo](.github/demo/vi.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=vi_website)
+
+Xem miễn phí. Khi thanh toán, bạn sẽ dùng tiền thật.
+
 [Bắt đầu miễn phí](https://boltutil.com/vi/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=vi_start) · [Tài liệu API](https://boltutil.com/vi/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=vi_docs) · [Bảng giá](https://boltutil.com/vi/pricing?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=vi_pricing)
 
 BoltUtil là API thanh toán stablecoin và trang thanh toán lưu trữ sẵn, không lưu ký, dành cho website, SaaS và cửa hàng WooCommerce. Máy chủ người bán tạo đơn; khách chuyển tiền đến ví người bán. BoltUtil kiểm tra giao dịch và xác nhận trên chuỗi rồi gửi Webhook có chữ ký. Dịch vụ không yêu cầu khóa riêng hay cụm từ khôi phục.
@@ -24,6 +28,8 @@ BoltUtil là API thanh toán stablecoin và trang thanh toán lưu trữ sẵn, 
 | [![Đang xác nhận](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![Đã xác nhận](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 </details>
+
+[**Khám phá cách thanh toán bằng USDT và USDC tại cửa hàng demo ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=vi_website) · Xem miễn phí. Khi thanh toán, bạn sẽ dùng tiền thật.
 
 ## Mạng và loại tài sản
 

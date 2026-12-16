@@ -4,6 +4,10 @@
 
 ## Pagamentos em USDT e USDC, direto para sua carteira.
 
+[![Loja de demonstração](.github/demo/pt-BR.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=pt-BR_website)
+
+A navegação é gratuita. Os pagamentos usam fundos reais.
+
 [Começar grátis](https://boltutil.com/pt/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=pt-BR_start) · [Documentação API](https://boltutil.com/pt/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=pt-BR_docs) · [Preços](https://boltutil.com/pt/pricing?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=pt-BR_pricing)
 
 BoltUtil é uma API de pagamentos em stablecoins com checkout hospedado e sem custódia para sites, SaaS e lojas WooCommerce. Seu servidor cria o pedido, e o cliente paga à carteira do comerciante. O serviço verifica a transferência e as confirmações antes de enviar um Webhook assinado. Não solicita chaves privadas ou frases de recuperação.
@@ -24,6 +28,8 @@ BoltUtil é uma API de pagamentos em stablecoins com checkout hospedado e sem cu
 | [![Confirmando](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![Pagamento confirmado](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 </details>
+
+[**Explore o checkout com USDT e USDC na loja de demonstração ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=pt-BR_website) · A navegação é gratuita. Os pagamentos usam fundos reais.
 
 ## Redes e novidades
 

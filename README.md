@@ -13,13 +13,17 @@ This repository contains public documentation and integration examples, not the 
 [![Networks](https://img.shields.io/badge/Networks-6_including_Base-0052FF?style=flat-square)](https://boltutil.com/docs/base-integration?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_readme)
 [![Examples](https://github.com/boltutil/boltutil/actions/workflows/examples.yml/badge.svg)](https://github.com/boltutil/boltutil/actions/workflows/examples.yml)
 
-[**Start free**](https://boltutil.com/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_start) · [**API documentation**](https://boltutil.com/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_docs) · [**Try checkout interactions**](https://boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_checkout-demo#wallet-checkout) · [**WooCommerce demo shop**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_website) · [**Install the WooCommerce plugin**](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
+[![Live Demo Store](.github/demo/en.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_website)
+
+Browsing is free. Payments use real funds.
+
+[**Start free**](https://boltutil.com/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_start) · [**API documentation**](https://boltutil.com/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_docs) · [**Try checkout interactions**](https://boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_checkout-demo#wallet-checkout) · [**Install the WooCommerce plugin**](https://wordpress.org/plugins/boltutil-payments-for-woocommerce/)
 
 Create an order from your backend. Your customer pays the merchant’s receiving wallet. BoltUtil matches the on-chain transfer, waits for the required confirmation or finality, then sends a signed Webhook so your application can fulfill the order.
 
 [Explore server examples](examples/README.md) · [Download the 26-second payment API demo (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
-The exact amount for this order is **10.001 USDT**. Pay by wallet or manual transfer. Once detected, wait for confirmation without sending again. Purchases in the separate demo shop use real funds.
+The exact amount for this order is **10.001 USDT**. Pay by wallet or manual transfer. Once detected, wait for confirmation without sending again.
 
 **Simulated order. Do not send funds.**
 
@@ -30,6 +34,8 @@ The exact amount for this order is **10.001 USDT**. Pay by wallet or manual tran
 | Confirming | Payment confirmed |
 |:---:|:---:|
 | [![Confirming](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![Payment confirmed](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
+
+[**Explore USDT and USDC checkout in the demo store ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=en_website) · Browsing is free. Payments use real funds.
 
 ## Integration overview
 

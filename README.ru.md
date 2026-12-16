@@ -4,6 +4,10 @@
 
 ## Принимайте USDT и USDC напрямую на свой кошелёк.
 
+[![Демомагазин](.github/demo/ru.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ru_website)
+
+Просмотр бесплатный. Для оплаты используются реальные средства.
+
 [Начать бесплатно](https://boltutil.com/ru/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ru_start) · [Документация API](https://boltutil.com/ru/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ru_docs) · [Тарифы](https://boltutil.com/ru/pricing?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ru_pricing)
 
 BoltUtil — API платежей в стейблкоинах и размещённая платёжная страница без хранения средств платформой. Подходит для сайтов, SaaS и магазинов WooCommerce. Сервер продавца создаёт заказ; клиент переводит средства на адрес продавца. После проверки перевода и подтверждений BoltUtil отправляет подписанный Webhook. Приватные ключи и seed-фразы не требуются.
@@ -24,6 +28,8 @@ BoltUtil — API платежей в стейблкоинах и размещё�
 | [![Подтверждение](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![Платёж подтверждён](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 </details>
+
+[**Попробуйте оформление заказа в USDT и USDC в демомагазине ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ru_website) · Просмотр бесплатный. Для оплаты используются реальные средства.
 
 ## Сети и активы
 

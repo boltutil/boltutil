@@ -4,6 +4,10 @@
 
 ## USDT와 USDC 결제, 내 지갑으로 직접.
 
+[![데모 스토어](.github/demo/ko.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ko_website)
+
+둘러보기는 무료입니다. 결제 시 실제 자금이 사용됩니다.
+
 [무료로 시작](https://boltutil.com/ko/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ko_start) · [API 문서](https://boltutil.com/ko/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ko_docs) · [요금](https://boltutil.com/ko/pricing?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ko_pricing)
 
 BoltUtil은 웹사이트, SaaS, WooCommerce 스토어를 위한 비수탁 스테이블코인 결제 API와 호스팅 결제 페이지입니다. 판매자 서버가 주문을 만들고 고객은 판매자의 수취 주소로 송금합니다. BoltUtil은 온체인 전송과 확인 조건을 검증한 뒤 서명된 Webhook을 보냅니다. 개인 키나 복구 문구를 요구하지 않습니다.
@@ -24,6 +28,8 @@ BoltUtil은 웹사이트, SaaS, WooCommerce 스토어를 위한 비수탁 스테
 | [![확인 중](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![결제 완료](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 </details>
+
+[**데모 스토어에서 USDT 및 USDC 결제 화면 보기 ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ko_website) · 둘러보기는 무료입니다. 결제 시 실제 자금이 사용됩니다.
 
 ## 네트워크와 자산
 

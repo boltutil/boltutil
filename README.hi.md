@@ -4,6 +4,10 @@
 
 ## USDT और USDC भुगतान सीधे आपके वॉलेट में।
 
+[![डेमो स्टोर](.github/demo/hi.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=hi_website)
+
+स्टोर देखना मुफ़्त है। भुगतान में असली पैसे लगते हैं।
+
 [मुफ़्त शुरू करें](https://boltutil.com/hi/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=hi_start) · [API दस्तावेज़](https://boltutil.com/hi/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=hi_docs) · [कीमतें](https://boltutil.com/hi/pricing?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=hi_pricing)
 
 BoltUtil वेबसाइट, SaaS और WooCommerce स्टोर के लिए एक नॉन-कस्टोडियल स्टेबलकॉइन भुगतान API और होस्ट किया गया चेकआउट है। व्यापारी का सर्वर ऑर्डर बनाता है और ग्राहक व्यापारी के पते पर भुगतान करता है। BoltUtil ऑन-चेन ट्रांसफ़र और आवश्यक पुष्टियों की जाँच के बाद हस्ताक्षरित Webhook भेजता है। यह निजी कुंजी या रिकवरी फ़्रेज़ नहीं माँगता।
@@ -24,6 +28,8 @@ BoltUtil वेबसाइट, SaaS और WooCommerce स्टोर के �
 | [![पुष्टि जारी है](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![भुगतान की पुष्टि हुई](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 </details>
+
+[**डेमो स्टोर में USDT और USDC से भुगतान की प्रक्रिया देखें ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=hi_website) · स्टोर देखना मुफ़्त है। भुगतान में असली पैसे लगते हैं।
 
 ## नेटवर्क और एसेट
 

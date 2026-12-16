@@ -4,6 +4,10 @@
 
 ## مدفوعات USDT وUSDC تصل مباشرة إلى محفظتك.
 
+[![المتجر التجريبي](.github/demo/ar.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ar_website)
+
+التصفح مجاني. تُستخدم أموال حقيقية عند الدفع.
+
 [ابدأ مجانًا](https://boltutil.com/ar/auth/register?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ar_start) · [وثائق API](https://boltutil.com/ar/developer-docs?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ar_docs) · [الأسعار](https://boltutil.com/ar/pricing?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ar_pricing)
 
 BoltUtil هو واجهة API لمدفوعات العملات المستقرة وصفحة دفع مستضافة دون حفظ الأموال لدى المنصة، للمواقع وخدمات SaaS ومتاجر WooCommerce. ينشئ خادم التاجر الطلب، ويدفع العميل إلى عنوان التاجر. يتحقق BoltUtil من التحويل وتأكيدات الشبكة ثم يرسل Webhook موقّعًا. لا يطلب المفاتيح الخاصة أو عبارات الاسترداد.
@@ -24,6 +28,8 @@ BoltUtil هو واجهة API لمدفوعات العملات المستقرة و
 | [![جارٍ التأكيد](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![تم تأكيد الدفع](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 </details>
+
+[**استكشف الدفع بعملتَي USDT وUSDC في المتجر التجريبي ↗**](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ar_website) · التصفح مجاني. تُستخدم أموال حقيقية عند الدفع.
 
 ## الشبكات والأصول
 
