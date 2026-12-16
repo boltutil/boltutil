@@ -8,6 +8,23 @@
 
 BoltUtil; web siteleri, SaaS ürünleri ve WooCommerce mağazaları için saklama hizmeti sunmayan bir stablecoin ödeme API’si ve barındırılan ödeme sayfasıdır. Sunucunuz siparişi oluşturur, müşteri satıcının adresine ödeme yapar. BoltUtil zincir üzerindeki transferi ve onayları doğruladıktan sonra imzalı Webhook gönderir. Özel anahtar veya kurtarma ifadesi istemez.
 
+[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+
+<details>
+<summary>USDT · Cüzdanla ödeme / Manuel transfer</summary>
+
+**Örnek sipariş. Para göndermeyin.**
+
+| Cüzdanla ödeme | Manuel transfer |
+|:---:|:---:|
+| [![Cüzdanla ödeme](assets/screenshot-3.jpg)](assets/screenshot-3.jpg) | [![Manuel transfer](assets/screenshot-4.jpg)](assets/screenshot-4.jpg) |
+
+| Onaylanıyor | Ödeme onaylandı |
+|:---:|:---:|
+| [![Onaylanıyor](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![Ödeme onaylandı](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
+
+</details>
+
 ## Ağlar ve varlıklar
 
 Tek entegrasyon altı ağı ve on bir varlık/ağ çiftini kapsar. TRON’da USDT; Ethereum, Polygon PoS ve Solana’da USDT ile yerel USDC; BNB Smart Chain’de USDT ile Binance-Peg USDC; Base’de Bridged USDT ile yerel USDC desteklenir. Yalnızca hizmetin etkinleştirdiği ve aktif alıcı adresi bulunan yollar görünür. Yerel, köprülenmiş ve sabitlenmiş tokenlar birbirinin yerine kullanılamaz; siparişin sözleşmesini veya mint adresini kontrol edin. Base varsayılan olarak L2 onayı kullanır ve yapılandırılmış koşullar karşılandığında siparişi günceller. Sıkı mod L1 kesinleşmesini bekler. Süre ağ ve hizmet koşullarına bağlıdır; sabit süre garanti edilmez.

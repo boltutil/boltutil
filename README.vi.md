@@ -8,6 +8,23 @@
 
 BoltUtil là API thanh toán stablecoin và trang thanh toán lưu trữ sẵn, không lưu ký, dành cho website, SaaS và cửa hàng WooCommerce. Máy chủ người bán tạo đơn; khách chuyển tiền đến ví người bán. BoltUtil kiểm tra giao dịch và xác nhận trên chuỗi rồi gửi Webhook có chữ ký. Dịch vụ không yêu cầu khóa riêng hay cụm từ khôi phục.
 
+[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+
+<details>
+<summary>USDT · Thanh toán bằng ví / Chuyển thủ công</summary>
+
+**Đơn hàng mô phỏng. Không gửi tiền.**
+
+| Thanh toán bằng ví | Chuyển thủ công |
+|:---:|:---:|
+| [![Thanh toán bằng ví](assets/screenshot-3.jpg)](assets/screenshot-3.jpg) | [![Chuyển thủ công](assets/screenshot-4.jpg)](assets/screenshot-4.jpg) |
+
+| Đang xác nhận | Đã xác nhận |
+|:---:|:---:|
+| [![Đang xác nhận](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![Đã xác nhận](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
+
+</details>
+
 ## Mạng và loại tài sản
 
 Một quy trình tích hợp cho sáu mạng và mười một cặp tài sản/mạng. TRON hỗ trợ USDT. Ethereum, Polygon PoS và Solana hỗ trợ USDT cùng USDC gốc. BNB Smart Chain hỗ trợ USDT và Binance-Peg USDC. Base hỗ trợ Bridged USDT và USDC gốc. Chỉ hiển thị tuyến đã được dịch vụ bật và có địa chỉ nhận đang hoạt động. Token gốc, token qua cầu nối và token neo giá không thay thế cho nhau: dùng đúng hợp đồng hoặc mint của đơn. Base mặc định dùng xác nhận L2 và cập nhật đơn khi đáp ứng điều kiện đã cấu hình. Chế độ nghiêm ngặt chờ tính cuối cùng L1. Thời gian phụ thuộc mạng và dịch vụ; không bảo đảm thời gian cố định.

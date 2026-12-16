@@ -8,6 +8,23 @@
 
 BoltUtil é uma API de pagamentos em stablecoins com checkout hospedado e sem custódia para sites, SaaS e lojas WooCommerce. Seu servidor cria o pedido, e o cliente paga à carteira do comerciante. O serviço verifica a transferência e as confirmações antes de enviar um Webhook assinado. Não solicita chaves privadas ou frases de recuperação.
 
+[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+
+<details>
+<summary>USDT · Pagar com carteira / Transferência manual</summary>
+
+**Pedido simulado. Não envie fundos.**
+
+| Pagar com carteira | Transferência manual |
+|:---:|:---:|
+| [![Pagar com carteira](assets/screenshot-3.jpg)](assets/screenshot-3.jpg) | [![Transferência manual](assets/screenshot-4.jpg)](assets/screenshot-4.jpg) |
+
+| Confirmando | Pagamento confirmado |
+|:---:|:---:|
+| [![Confirmando](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![Pagamento confirmado](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
+
+</details>
+
 ## Redes e novidades
 
 Uma integração cobre seis redes e onze combinações de ativo/rede. TRON aceita USDT. Ethereum, Polygon PoS e Solana aceitam USDT e USDC nativo. BNB Smart Chain aceita USDT e Binance-Peg USDC. Base aceita Bridged USDT e USDC nativo. As rotas precisam estar ativadas pelo serviço e ter uma carteira receptora ativa. Tokens nativos, bridged e vinculados não são intercambiáveis; use o contrato ou mint do pedido. Base usa confirmação L2 por padrão e atualiza o pedido quando os requisitos configurados são atendidos. O modo estrito aguarda a finalidade L1. O tempo depende da rede e do serviço; não há prazo fixo garantido.

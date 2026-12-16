@@ -8,6 +8,23 @@
 
 BoltUtil은 웹사이트, SaaS, WooCommerce 스토어를 위한 비수탁 스테이블코인 결제 API와 호스팅 결제 페이지입니다. 판매자 서버가 주문을 만들고 고객은 판매자의 수취 주소로 송금합니다. BoltUtil은 온체인 전송과 확인 조건을 검증한 뒤 서명된 Webhook을 보냅니다. 개인 키나 복구 문구를 요구하지 않습니다.
 
+[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+
+<details>
+<summary>USDT · 지갑 결제 / 수동 송금</summary>
+
+**모의 주문입니다. 송금하지 마세요.**
+
+| 지갑 결제 | 수동 송금 |
+|:---:|:---:|
+| [![지갑 결제](assets/screenshot-3.jpg)](assets/screenshot-3.jpg) | [![수동 송금](assets/screenshot-4.jpg)](assets/screenshot-4.jpg) |
+
+| 확인 중 | 결제 완료 |
+|:---:|:---:|
+| [![확인 중](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![결제 완료](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
+
+</details>
+
 ## 네트워크와 자산
 
 하나의 연동으로 6개 네트워크와 11개 자산/네트워크 조합을 지원합니다. TRON은 USDT, Ethereum·Polygon PoS·Solana는 USDT와 네이티브 USDC, BNB Smart Chain은 USDT와 Binance-Peg USDC, Base는 Bridged USDT와 네이티브 USDC를 지원합니다. 서비스가 활성화하고 판매자의 수취 주소가 활성 상태인 경로만 표시됩니다. 네이티브·브리지·페그 토큰은 서로 대체할 수 없습니다. 주문에 지정된 컨트랙트 또는 mint를 확인하세요. Base는 기본적으로 L2 확인을 사용하며 설정된 확인 조건을 충족하면 주문을 업데이트합니다. 엄격 모드는 L1 최종성을 기다립니다. 소요 시간은 네트워크와 서비스 상태에 따라 달라지며 고정 시간을 보장하지 않습니다.

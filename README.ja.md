@@ -8,6 +8,23 @@
 
 BoltUtil は、Web サイト、SaaS、WooCommerce ストア向けの非カストディ型ステーブルコイン決済 API とホスト型決済ページです。加盟店のサーバーが注文を作成し、購入者が加盟店の受取アドレスへ送金します。BoltUtil はオンチェーン送金と承認条件を確認し、署名付き Webhook を送ります。秘密鍵やリカバリーフレーズは要求しません。
 
+[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+
+<details>
+<summary>USDT · ウォレット決済 / 手動送金</summary>
+
+**デモ注文です。送金しないでください。**
+
+| ウォレット決済 | 手動送金 |
+|:---:|:---:|
+| [![ウォレット決済](assets/screenshot-3.jpg)](assets/screenshot-3.jpg) | [![手動送金](assets/screenshot-4.jpg)](assets/screenshot-4.jpg) |
+
+| 確認中 | 決済完了 |
+|:---:|:---:|
+| [![確認中](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![決済完了](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
+
+</details>
+
 ## 対応ネットワークと資産
 
 6 ネットワーク、11 種類の資産・ネットワーク組み合わせを共通の手順で接続できます。TRON は USDT、Ethereum・Polygon PoS・Solana は USDT とネイティブ USDC、BNB Smart Chain は USDT と Binance-Peg USDC、Base は Bridged USDT とネイティブ USDC に対応します。サービスで有効化され、加盟店の受取アドレスが有効な経路のみ表示します。ネイティブ、ブリッジ、ペッグ版は別の資産です。注文指定のコントラクトまたは Mint を使用してください。Base は標準で L2 承認を使用し、設定された承認条件を満たした後に注文を更新します。厳格モードでは L1 ファイナリティを待ちます。所要時間はネットワークとサービスの状態により変わり、一定時間を保証しません。

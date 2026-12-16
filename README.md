@@ -17,9 +17,19 @@ This repository contains public documentation and integration examples, not the 
 
 Create an order from your backend. Your customer pays the merchant’s receiving wallet. BoltUtil matches the on-chain transfer, waits for the required confirmation or finality, then sends a signed Webhook so your application can fulfill the order.
 
-![BoltUtil website interaction demo: Ethereum USDT, wallet selection and manual-transfer tabs](assets/wallet-checkout-2026-11.jpg)
+[Explore server examples](examples/README.md) · [Watch the 26-second payment API demo (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
-*Screenshot of the live website’s interactive demonstration. The illustrated address and QR code are not payment instructions. The separate demo shop supports real small purchases: payments there use real funds.*
+The exact amount for this order is **10.001 USDT**. Pay by wallet or manual transfer. Once detected, wait for confirmation without sending again. Purchases in the separate demo shop use real funds.
+
+**Simulated order. Do not send funds.**
+
+| Wallet payment | Manual transfer |
+|:---:|:---:|
+| [![Wallet payment](assets/screenshot-3.jpg)](assets/screenshot-3.jpg) | [![Manual transfer](assets/screenshot-4.jpg)](assets/screenshot-4.jpg) |
+
+| Confirming | Payment confirmed |
+|:---:|:---:|
+| [![Confirming](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![Payment confirmed](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 ## Integration overview
 
@@ -124,7 +134,7 @@ Import [OpenAPI](openapi.yaml) or the [Postman collection](postman/BoltUtil.post
 
 Invoice payments, Classic Checkout and Checkout Blocks now share the BoltUtil card, original project icons and a USDT/USDC switch.
 
-![WooCommerce v0.6.3 invoice payment with USDC and Base selected](https://raw.githubusercontent.com/boltutil/boltutil-payments-for-woocommerce/v0.6.3/wordpress-org-assets/screenshot-2.jpg)
+![WooCommerce · USDT · Ethereum (ERC20)](assets/screenshot-2.jpg)
 
 Requirements: WordPress **7.0+**, PHP **7.4+**, WooCommerce **11.1+**, HTTPS and a store currency of **USD**. The USD numeric total is the invoice basis; this plugin does not provide a live exchange-rate quote or lock. Customer network fees are separate.
 

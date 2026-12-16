@@ -12,9 +12,19 @@ BoltUtil 官方 API 集成文档与商户侧代码示例。通过非托管支付
 
 商户后端创建订单，用户向商户配置的收款地址付款。BoltUtil 匹配链上转账并等待确认或最终性，再发送带签名的回调，由您的业务系统发货、充值或开通服务。BoltUtil 不要求私钥、助记词或提币权限。
 
-![BoltUtil 官网交互演示：Ethereum USDT、钱包选择与手动转账切换](assets/wallet-checkout-2026-11.jpg)
+[查看服务端接入示例](examples/README.zh-CN.md) · [观看 26 秒英文演示（MP4）](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
 
-*图片来自线上官网的交互演示，展示地址与二维码不能用于付款。独立演示商店允许真实小额购买，付款会使用真实资金。*
+本例应付 **10.001 USDT**。客户可用钱包支付或手动转账。检测到交易后，请等待确认，无需再次付款。演示商店实际下单会使用真实资金。
+
+**模拟订单，请勿付款。**
+
+| 钱包支付 | 手动转账 |
+|:---:|:---:|
+| [![钱包支付](assets/screenshot-3.jpg)](assets/screenshot-3.jpg) | [![手动转账](assets/screenshot-4.jpg)](assets/screenshot-4.jpg) |
+
+| 确认中 | 支付完成 |
+|:---:|:---:|
+| [![确认中](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![支付完成](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
 
 ## 接入能力概览
 
@@ -97,7 +107,7 @@ Base 默认使用 L2 确认，满足配置的确认条件后更新订单。管�
 
 账单付款页、经典结账与 Checkout Blocks 已统一为 BoltUtil 卡片样式，使用项目原始图标并支持 USDT/USDC 切换。
 
-![WooCommerce v0.6.3 账单付款页，选择 USDC 和 Base](https://raw.githubusercontent.com/boltutil/boltutil-payments-for-woocommerce/v0.6.3/wordpress-org-assets/screenshot-2.jpg)
+![WooCommerce · USDT · Ethereum (ERC20)](assets/screenshot-2.jpg)
 
 要求：WordPress **7.0+**、PHP **7.4+**、WooCommerce **11.1+**、HTTPS、商店币种为 **USD**。美元数值总价作为稳定币账单基准，插件不提供实时兑换报价或汇率锁定，用户网络手续费单独计算。
 

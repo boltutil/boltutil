@@ -8,6 +8,23 @@
 
 BoltUtil هو واجهة API لمدفوعات العملات المستقرة وصفحة دفع مستضافة دون حفظ الأموال لدى المنصة، للمواقع وخدمات SaaS ومتاجر WooCommerce. ينشئ خادم التاجر الطلب، ويدفع العميل إلى عنوان التاجر. يتحقق BoltUtil من التحويل وتأكيدات الشبكة ثم يرسل Webhook موقّعًا. لا يطلب المفاتيح الخاصة أو عبارات الاسترداد.
 
+[▶ BoltUtil API · EN · 26 s (MP4)](https://raw.githubusercontent.com/boltutil/boltutil/main/assets/BoltUtil-API-EN-720p.mp4)
+
+<details>
+<summary>USDT · الدفع بالمحفظة / التحويل اليدوي</summary>
+
+**طلب تجريبي. لا ترسل أموالاً.**
+
+| الدفع بالمحفظة | التحويل اليدوي |
+|:---:|:---:|
+| [![الدفع بالمحفظة](assets/screenshot-3.jpg)](assets/screenshot-3.jpg) | [![التحويل اليدوي](assets/screenshot-4.jpg)](assets/screenshot-4.jpg) |
+
+| جارٍ التأكيد | تم تأكيد الدفع |
+|:---:|:---:|
+| [![جارٍ التأكيد](assets/screenshot-5.jpg)](assets/screenshot-5.jpg) | [![تم تأكيد الدفع](assets/screenshot-6.jpg)](assets/screenshot-6.jpg) |
+
+</details>
+
 ## الشبكات والأصول
 
 تكامل واحد لست شبكات وإحدى عشرة تركيبة أصل/شبكة. تدعم TRON عملة USDT. تدعم Ethereum وPolygon PoS وSolana عملتي USDT وUSDC الأصلي. تدعم BNB Smart Chain عملتي USDT وBinance-Peg USDC. تدعم Base عملتي Bridged USDT وUSDC الأصلي. تظهر المسارات التي فعّلها النظام ولها عنوان استقبال نشط للتاجر فقط. النسخ الأصلية والمجسّرة والمربوطة ليست قابلة للاستبدال؛ استخدم العقد أو mint المحدد في الطلب. تستخدم Base تأكيد L2 افتراضيًا، ويُحدّث الطلب بعد استيفاء شروط التأكيد المهيأة. ينتظر الوضع الصارم نهائية L1. يعتمد الوقت على حالة الشبكة والخدمة ولا يُضمن وقت ثابت.
