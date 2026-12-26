@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
+[**加入 BoltUtil Telegram 开发者社区**](https://t.me/boltutil_developers)
+
 ## USDT / USDC 收款，资金直达您的钱包
 
 BoltUtil 官方 API 集成文档与商户侧代码示例。通过非托管支付 API 与托管收银台，在已启用的六条网络上接收 USDT / USDC，资金直达商户配置的收款钱包。

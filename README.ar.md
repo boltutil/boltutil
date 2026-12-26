@@ -2,6 +2,8 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md) · [Tiếng Việt](README.vi.md) · [Türkçe](README.tr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [हिन्दी](README.hi.md)
 
+[**انضم إلى مجتمع مطوري BoltUtil على Telegram**](https://t.me/boltutil_developers)
+
 ## مدفوعات USDT وUSDC تصل مباشرة إلى محفظتك.
 
 [![المتجر التجريبي](.github/demo/ar.svg)](https://shop-test.boltutil.com/?utm_source=github&utm_medium=referral&utm_campaign=integration_hub&utm_content=ar_website)
